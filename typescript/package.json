@@ -1,0 +1,20 @@
+{
+  "name": "@rbxts/gladnet4",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Ordered Roblox sessions, reliable client transport and typed message handlers for roblox-ts",
+  "main": "out/init.luau",
+  "types": "out/index.d.ts",
+  "files": ["out", "default.project.json"],
+  "scripts": {
+    "build": "rbxtsc --type package",
+    "test": "npm run build && node tests/run.cjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@rbxts/compiler-types": "3.0.0-types.0",
+    "@rbxts/types": "1.0.965",
+    "roblox-ts": "3.0.0",
+    "typescript": "5.5.3"
+  }
+}
